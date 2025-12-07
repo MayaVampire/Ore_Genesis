@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "ruby",
+  "category": "equipment",
+  "ingredients": [
+    "ore_genesis:ruby_gem",
+    "ore_genesis:ruby_gem",
+    "ore_genesis:ruby_gem",
+    "ore_genesis:ruby_gem",
+    "ore_genesis:ruby_gem",
+    "ore_genesis:ruby_gem",
+    "ore_genesis:ruby_gem"
+  ],
+  "result": {
+    "id": "ore_genesis:ruby_leggings",
+    "count": 1
+  }
+}

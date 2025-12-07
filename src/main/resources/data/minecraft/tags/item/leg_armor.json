@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "ore_genesis:bismuth_leggings",
+    "ore_genesis:ruby_leggings",
+    "ore_genesis:sapphire_leggings"
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "ore_genesis:sapphire_chestplate",
+    "ore_genesis:ruby_chestplate",
+    "ore_genesis:bismuth_chestplate"
+  ]
+}

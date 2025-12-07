@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "ore_genesis:ruby_gem"
+  },
+  "result": {
+    "id": "ore_genesis:blockof_ruby",
+    "count": 1
+  }
+}

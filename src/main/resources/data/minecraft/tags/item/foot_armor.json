@@ -1,0 +1,8 @@
+{
+  "replace": false,
+  "values": [
+    "ore_genesis:ruby_boots",
+    "ore_genesis:sapphire_boots",
+    "ore_genesis:bismuth_boots"
+  ]
+}

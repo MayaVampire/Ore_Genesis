@@ -1,0 +1,16 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "category": "misc",
+  "pattern": [
+    "aaa",
+    "aaa",
+    "aaa"
+  ],
+  "key": {
+    "a": "ore_genesis:sapphire_gem"
+  },
+  "result": {
+    "id": "ore_genesis:block_of_sapphire",
+    "count": 1
+  }
+}

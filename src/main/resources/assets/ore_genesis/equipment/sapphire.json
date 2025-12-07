@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ore_genesis:sapphire"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "ore_genesis:sapphire"
+      }
+    ]
+  }
+}

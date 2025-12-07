@@ -1,0 +1,14 @@
+{
+  "layers": {
+    "humanoid": [
+      {
+        "texture": "ore_genesis:ruby"
+      }
+    ],
+    "humanoid_leggings": [
+      {
+        "texture": "ore_genesis:ruby"
+      }
+    ]
+  }
+}

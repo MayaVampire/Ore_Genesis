@@ -1,0 +1,27 @@
+{
+  "_fv": 79,
+  "_type": "recipe",
+  "definition": {
+    "recipeType": "Blasting",
+    "recipeRetstackSize": 1,
+    "group": "",
+    "unlockingItems": [
+      {
+        "value": "CUSTOM:RawSapphire"
+      }
+    ],
+    "cookingBookCategory": "MISC",
+    "xpReward": 1.7,
+    "cookingTime": 80,
+    "craftingBookCategory": "MISC",
+    "recipeShapeless": false,
+    "blastingInputStack": {
+      "value": "CUSTOM:RawSapphire"
+    },
+    "blastingReturnStack": {
+      "value": "CUSTOM:SapphireGem"
+    },
+    "name": "sapphire_recipe_blasting",
+    "namespace": "mod"
+  }
+}

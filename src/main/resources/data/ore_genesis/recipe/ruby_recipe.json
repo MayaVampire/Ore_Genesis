@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:smelting",
+  "category": "misc",
+  "experience": 2.2,
+  "cookingtime": 200,
+  "ingredient": "ore_genesis:raw_ruby",
+  "result": {
+    "id": "ore_genesis:ruby_gem"
+  }
+}

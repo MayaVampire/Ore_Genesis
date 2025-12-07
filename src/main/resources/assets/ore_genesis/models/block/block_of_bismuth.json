@@ -1,0 +1,13 @@
+{
+  "parent": "block/cube",
+  "textures": {
+    "down": "ore_genesis:block/bismuth_block",
+    "up": "ore_genesis:block/bismuth_block",
+    "north": "ore_genesis:block/bismuth_block",
+    "east": "ore_genesis:block/bismuth_block",
+    "south": "ore_genesis:block/bismuth_block",
+    "west": "ore_genesis:block/bismuth_block",
+    "particle": "ore_genesis:block/bismuth_block"
+  },
+  "render_type": "solid"
+}

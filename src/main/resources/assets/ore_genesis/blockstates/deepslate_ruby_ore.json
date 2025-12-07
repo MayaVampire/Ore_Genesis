@@ -1,0 +1,7 @@
+{
+  "variants": {
+    "": {
+      "model": "ore_genesis:block/deepslate_ruby_ore"
+    }
+  }
+}

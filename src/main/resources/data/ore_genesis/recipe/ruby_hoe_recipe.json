@@ -1,0 +1,15 @@
+{
+  "type": "minecraft:crafting_shapeless",
+  "group": "ruby",
+  "category": "equipment",
+  "ingredients": [
+    "ore_genesis:ruby_gem",
+    "ore_genesis:ruby_gem",
+    "minecraft:stick",
+    "minecraft:stick"
+  ],
+  "result": {
+    "id": "ore_genesis:ruby_hoe",
+    "count": 1
+  }
+}

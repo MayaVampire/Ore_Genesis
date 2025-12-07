@@ -1,0 +1,1090 @@
+{
+  "mod_elements": [
+    {
+      "name": "RubyGem",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_gem",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/models/item/ruby_gem.json",
+          "src/main/java/net/mayavampire/oregenesis/item/RubyGemItem.java",
+          "src/main/resources/assets/ore_genesis/items/ruby_gem.json"
+        ]
+      }
+    },
+    {
+      "name": "OreGenesisItemsTab",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ore_genesis_items_tab",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "RawRuby",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_ruby",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/items/raw_ruby.json",
+          "src/main/resources/assets/ore_genesis/models/item/raw_ruby.json",
+          "src/main/java/net/mayavampire/oregenesis/item/RawRubyItem.java"
+        ]
+      }
+    },
+    {
+      "name": "OreGenesisOreTab",
+      "type": "tab",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ore_genesis_ore_tab",
+      "metadata": {
+        "files": []
+      }
+    },
+    {
+      "name": "RawBisumthj",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_bisumth",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/items/raw_bisumth.json",
+          "src/main/java/net/mayavampire/oregenesis/item/RawBisumthjItem.java",
+          "src/main/resources/assets/ore_genesis/models/item/raw_bisumth.json"
+        ]
+      }
+    },
+    {
+      "name": "BismuthGem",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bismuth_gem",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/models/item/bismuth_gem.json",
+          "src/main/java/net/mayavampire/oregenesis/item/BismuthGemItem.java",
+          "src/main/resources/assets/ore_genesis/items/bismuth_gem.json"
+        ]
+      }
+    },
+    {
+      "name": "RawSapphire",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "raw_sapphire",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/items/raw_sapphire.json",
+          "src/main/java/net/mayavampire/oregenesis/item/RawSapphireItem.java",
+          "src/main/resources/assets/ore_genesis/models/item/raw_sapphire.json"
+        ]
+      }
+    },
+    {
+      "name": "SapphireGem",
+      "type": "item",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sapphire_gem",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/models/item/sapphire_gem.json",
+          "src/main/resources/assets/ore_genesis/items/sapphire_gem.json",
+          "src/main/java/net/mayavampire/oregenesis/item/SapphireGemItem.java"
+        ]
+      }
+    },
+    {
+      "name": "Sapphireor",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sapphireor",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/sapphire_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "SapphireOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sapphire_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mayavampire/oregenesis/block/SapphireOreBlock.java",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/items/sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/sapphire_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/models/block/sapphire_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "Deepslatesapphireored",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslatesapphireored",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/deepslate_sapphire_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "DeepslateSapphireOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslate_sapphire_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/deepslate_sapphire_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/deepslate_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/items/deepslate_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/models/block/deepslate_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/deepslate_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/deepslate_sapphire_ore.json",
+          "src/main/java/net/mayavampire/oregenesis/block/DeepslateSapphireOreBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "BlockofRuby",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "blockof_ruby",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/blockof_ruby.json",
+          "src/main/resources/assets/ore_genesis/models/item/blockof_ruby.json",
+          "src/main/resources/assets/ore_genesis/blockstates/blockof_ruby.json",
+          "src/main/java/net/mayavampire/oregenesis/block/BlockofRubyBlock.java",
+          "src/main/resources/assets/ore_genesis/items/blockof_ruby.json",
+          "src/main/resources/assets/ore_genesis/models/block/blockof_ruby.json"
+        ]
+      }
+    },
+    {
+      "name": "BlockOfBismuth",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_of_bismuth",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/blockstates/block_of_bismuth.json",
+          "src/main/resources/data/ore_genesis/loot_table/blocks/block_of_bismuth.json",
+          "src/main/resources/assets/ore_genesis/items/block_of_bismuth.json",
+          "src/main/resources/assets/ore_genesis/models/item/block_of_bismuth.json",
+          "src/main/resources/assets/ore_genesis/models/block/block_of_bismuth.json",
+          "src/main/java/net/mayavampire/oregenesis/block/BlockOfBismuthBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "BlockOfSapphire",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_of_sapphire",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/blockstates/block_of_sapphire.json",
+          "src/main/resources/assets/ore_genesis/items/block_of_sapphire.json",
+          "src/main/resources/assets/ore_genesis/models/item/block_of_sapphire.json",
+          "src/main/resources/assets/ore_genesis/models/block/block_of_sapphire.json",
+          "src/main/resources/data/ore_genesis/loot_table/blocks/block_of_sapphire.json",
+          "src/main/java/net/mayavampire/oregenesis/block/BlockOfSapphireBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "RubyOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/ruby_ore.json",
+          "src/main/resources/data/ore_genesis/loot_table/blocks/ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/ruby_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/ruby_ore.json",
+          "src/main/java/net/mayavampire/oregenesis/block/RubyOreBlock.java",
+          "src/main/resources/assets/ore_genesis/blockstates/ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/models/block/ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/items/ruby_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "DeepslateRubyOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslate_ruby_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mayavampire/oregenesis/block/DeepslateRubyOreBlock.java",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/deepslate_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/items/deepslate_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/deepslate_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/models/block/deepslate_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/deepslate_ruby_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/deepslate_ruby_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyOreo",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_oreo",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/ruby_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "Deepslaterubyores",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslaterubyores",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/deepslate_ruby_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "Bismuthores",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bismuthores",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/bismuthores.json",
+          "src/main/resources/assets/ore_genesis/blockstates/bismuthores.json",
+          "src/main/resources/assets/ore_genesis/models/item/bismuthores.json",
+          "src/main/java/net/mayavampire/oregenesis/block/BismuthoresBlock.java",
+          "src/main/resources/assets/ore_genesis/models/block/bismuthores.json",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/bismuthores.json",
+          "src/main/resources/assets/ore_genesis/items/bismuthores.json"
+        ]
+      }
+    },
+    {
+      "name": "DeepslateBismuthOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deepslate_bismuth_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mayavampire/oregenesis/block/DeepslateBismuthOreBlock.java",
+          "src/main/resources/assets/ore_genesis/models/block/deepslate_bismuth_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/deepslate_bismuth_ore.json",
+          "src/main/resources/assets/ore_genesis/items/deepslate_bismuth_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/deepslate_bismuth_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/deepslate_bismuth_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/deepslate_bismuth_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "Bismuthore",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bismuthore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/bismuthores.json"
+        ]
+      }
+    },
+    {
+      "name": "DeepBismuthores",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "deep_bismuthores",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/deepslate_bismuth_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/ruby_recipe.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyRecipeBlasting",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_recipe_blasting",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/ruby_recipe_blasting.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_recipe_blasting.json"
+        ]
+      }
+    },
+    {
+      "name": "BlockOfRubyRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_of_ruby_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/advancement/recipes/block_of_ruby_recipe.json",
+          "src/main/resources/data/ore_genesis/recipe/block_of_ruby_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BlockOfBismuthRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "block_of_bismuth_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/advancement/recipes/block_of_bismuth_recipe.json",
+          "src/main/resources/data/ore_genesis/recipe/block_of_bismuth_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BismuthRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bismuth_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/bismuth_recipe_smelting.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/bismuth_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "BismuthRecipeBlasting",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bismuth_recipe_blasting",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/bismuth_recipe_blasting.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/bismuth_recipe_blasting.json"
+        ]
+      }
+    },
+    {
+      "name": "SapphireRecipeSmelting",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sapphire_recipe_smelting",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/sapphire_recipe_smelting.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/sapphire_recipe_smelting.json"
+        ]
+      }
+    },
+    {
+      "name": "SapphireRecipeBlasting",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sapphire_recipe_blasting",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/sapphire_recipe_blasting.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/sapphire_recipe_blasting.json"
+        ]
+      }
+    },
+    {
+      "name": "SapphireBlockRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sapphire_block_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/advancement/recipes/sapphire_block_recipe.json",
+          "src/main/resources/data/ore_genesis/recipe/sapphire_block_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "NetherRubyOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nether_ruby_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/nether_ruby_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/nether_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/models/block/nether_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/items/nether_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/nether_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/nether_ruby_ore.json",
+          "src/main/java/net/mayavampire/oregenesis/block/NetherRubyOreBlock.java"
+        ]
+      }
+    },
+    {
+      "name": "NetherBismuthOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nether_bismuth_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/models/block/nether_bismuth_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/nether_bismuth_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/nether_bismuth_ore.json",
+          "src/main/java/net/mayavampire/oregenesis/block/NetherBismuthOreBlock.java",
+          "src/main/resources/assets/ore_genesis/items/nether_bismuth_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/nether_bismuth_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/nether_bismuth_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "NetherOre",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nether_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/nether_ruby_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "NetherOres",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nether_ores",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/nether_bismuth_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "NetherSapphireOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nether_sapphire_ore",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mayavampire/oregenesis/block/NetherSapphireOreBlock.java",
+          "src/main/resources/assets/ore_genesis/items/nether_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/nether_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/models/block/nether_sapphire_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/nether_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/nether_sapphire_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/nether_sapphire_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "NetherSapphireores",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "nether_sapphireores",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/nether_sapphire_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "EndRubyOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "end_ruby_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/models/item/end_ruby_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/end_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/end_ruby_ore.json",
+          "src/main/resources/assets/ore_genesis/items/end_ruby_ore.json",
+          "src/main/java/net/mayavampire/oregenesis/block/EndRubyOreBlock.java",
+          "src/main/resources/assets/ore_genesis/models/block/end_ruby_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/end_ruby_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "EndSapphireOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "end_sapphire_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/items/end_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/models/block/end_sapphire_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/end_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/end_sapphire_ore.json",
+          "src/main/java/net/mayavampire/oregenesis/block/EndSapphireOreBlock.java",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/end_sapphire_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/end_sapphire_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "EndBismuthOre",
+      "type": "block",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "end_bismuth_ore",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/items/end_bismuth_ore.json",
+          "src/main/resources/assets/ore_genesis/blockstates/end_bismuth_ore.json",
+          "src/main/resources/assets/ore_genesis/models/block/end_bismuth_ore.json",
+          "src/main/resources/data/ore_genesis/worldgen/placed_feature/end_bismuth_ore.json",
+          "src/main/java/net/mayavampire/oregenesis/block/EndBismuthOreBlock.java",
+          "src/main/resources/data/ore_genesis/worldgen/configured_feature/end_bismuth_ore.json",
+          "src/main/resources/assets/ore_genesis/models/item/end_bismuth_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "Endrubyoree",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "endrubyoree",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/end_ruby_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "Endsapphireores",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "endsapphireores",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/end_sapphire_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "EndbismuthOres",
+      "type": "loottable",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "endbismuth_ores",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/loot_table/blocks/end_bismuth_ore.json"
+        ]
+      }
+    },
+    {
+      "name": "Ruby",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/models/item/ruby_helmet.json",
+          "src/main/resources/assets/ore_genesis/items/ruby_boots.json",
+          "src/main/java/net/mayavampire/oregenesis/client/renderer/item/RubyArmor.java",
+          "src/main/resources/assets/ore_genesis/equipment/ruby.json",
+          "src/main/resources/assets/ore_genesis/items/ruby_chestplate.json",
+          "src/main/resources/assets/ore_genesis/models/item/ruby_boots.json",
+          "src/main/resources/assets/ore_genesis/items/ruby_helmet.json",
+          "src/main/resources/assets/ore_genesis/models/item/ruby_leggings.json",
+          "src/main/java/net/mayavampire/oregenesis/item/RubyItem.java",
+          "src/main/resources/assets/ore_genesis/items/ruby_leggings.json",
+          "src/main/resources/assets/ore_genesis/models/item/ruby_chestplate.json"
+        ]
+      }
+    },
+    {
+      "name": "Bismuth",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "bismuth",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/items/bismuth_helmet.json",
+          "src/main/resources/assets/ore_genesis/equipment/bismuth.json",
+          "src/main/resources/assets/ore_genesis/items/bismuth_chestplate.json",
+          "src/main/resources/assets/ore_genesis/models/item/bismuth_helmet.json",
+          "src/main/resources/assets/ore_genesis/models/item/bismuth_boots.json",
+          "src/main/java/net/mayavampire/oregenesis/client/renderer/item/BismuthArmor.java",
+          "src/main/java/net/mayavampire/oregenesis/item/BismuthItem.java",
+          "src/main/resources/assets/ore_genesis/models/item/bismuth_leggings.json",
+          "src/main/resources/assets/ore_genesis/models/item/bismuth_chestplate.json",
+          "src/main/resources/assets/ore_genesis/items/bismuth_boots.json",
+          "src/main/resources/assets/ore_genesis/items/bismuth_leggings.json"
+        ]
+      }
+    },
+    {
+      "name": "Sapphire",
+      "type": "armor",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "sapphire",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/models/item/sapphire_chestplate.json",
+          "src/main/resources/assets/ore_genesis/equipment/sapphire.json",
+          "src/main/java/net/mayavampire/oregenesis/item/SapphireItem.java",
+          "src/main/java/net/mayavampire/oregenesis/client/renderer/item/SapphireArmor.java",
+          "src/main/resources/assets/ore_genesis/models/item/sapphire_helmet.json",
+          "src/main/resources/assets/ore_genesis/items/sapphire_helmet.json",
+          "src/main/resources/assets/ore_genesis/items/sapphire_chestplate.json",
+          "src/main/resources/assets/ore_genesis/items/sapphire_leggings.json",
+          "src/main/resources/assets/ore_genesis/models/item/sapphire_boots.json",
+          "src/main/resources/assets/ore_genesis/items/sapphire_boots.json",
+          "src/main/resources/assets/ore_genesis/models/item/sapphire_leggings.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyPickaxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_pickaxe",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/models/item/ruby_pickaxe.json",
+          "src/main/resources/assets/ore_genesis/items/ruby_pickaxe.json",
+          "src/main/java/net/mayavampire/oregenesis/item/RubyPickaxeItem.java"
+        ]
+      }
+    },
+    {
+      "name": "RubyHoe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_hoe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mayavampire/oregenesis/item/RubyHoeItem.java",
+          "src/main/resources/assets/ore_genesis/items/ruby_hoe.json",
+          "src/main/resources/assets/ore_genesis/models/item/ruby_hoe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubySword",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_sword",
+      "metadata": {
+        "files": [
+          "src/main/resources/assets/ore_genesis/items/ruby_sword.json",
+          "src/main/java/net/mayavampire/oregenesis/item/RubySwordItem.java",
+          "src/main/resources/assets/ore_genesis/models/item/ruby_sword.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyShovel",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_shovel",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mayavampire/oregenesis/item/RubyShovelItem.java",
+          "src/main/resources/assets/ore_genesis/items/ruby_shovel.json",
+          "src/main/resources/assets/ore_genesis/models/item/ruby_shovel.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyAxe",
+      "type": "tool",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_axe",
+      "metadata": {
+        "files": [
+          "src/main/java/net/mayavampire/oregenesis/item/RubyAxeItem.java",
+          "src/main/resources/assets/ore_genesis/items/ruby_axe.json",
+          "src/main/resources/assets/ore_genesis/models/item/ruby_axe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyArmorBootsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_armor_boots_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_armor_boots_recipe.json",
+          "src/main/resources/data/ore_genesis/recipe/ruby_armor_boots_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyArmorLeggingsRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_armor_leggings_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/ruby_armor_leggings_recipe.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_armor_leggings_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyArmorChestplateRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_armor_chestplate_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_armor_chestplate_recipe.json",
+          "src/main/resources/data/ore_genesis/recipe/ruby_armor_chestplate_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyArmorRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_armor_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_armor_recipe.json",
+          "src/main/resources/data/ore_genesis/recipe/ruby_armor_helmet_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyPickaxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_pickaxe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_pickaxe_recipe.json",
+          "src/main/resources/data/ore_genesis/recipe/ruby_pickaxe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyHoeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_hoe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/ruby_hoe_recipe.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_hoe_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubySwordRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_sword_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/ruby_sword_recipe.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_sword_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyShovelRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_shovel_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_shovel_recipe.json",
+          "src/main/resources/data/ore_genesis/recipe/ruby_shovel_recipe.json"
+        ]
+      }
+    },
+    {
+      "name": "RubyAxeRecipe",
+      "type": "recipe",
+      "compiles": true,
+      "locked_code": false,
+      "registry_name": "ruby_axe_recipe",
+      "metadata": {
+        "files": [
+          "src/main/resources/data/ore_genesis/recipe/ruby_axe_recipe.json",
+          "src/main/resources/data/ore_genesis/advancement/recipes/ruby_axe_recipe.json"
+        ]
+      }
+    }
+  ],
+  "variable_elements": [],
+  "sound_elements": [],
+  "tag_elements": {
+    "BLOCKS:minecraft:mineable/pickaxe": [
+      "~CUSTOM:EndBismuthOre",
+      "~CUSTOM:EndSapphireOre",
+      "~CUSTOM:EndRubyOre",
+      "~CUSTOM:NetherSapphireOre",
+      "~CUSTOM:NetherBismuthOre",
+      "~CUSTOM:NetherRubyOre",
+      "~CUSTOM:DeepslateBismuthOre",
+      "~CUSTOM:Bismuthores",
+      "~CUSTOM:DeepslateRubyOre",
+      "~CUSTOM:RubyOre",
+      "~CUSTOM:BlockOfSapphire",
+      "~CUSTOM:BlockOfBismuth",
+      "~CUSTOM:BlockofRuby",
+      "~CUSTOM:DeepslateSapphireOre",
+      "~CUSTOM:SapphireOre"
+    ],
+    "BLOCKS:minecraft:needs_iron_tool": [
+      "~CUSTOM:Bismuthores",
+      "~CUSTOM:BlockOfSapphire",
+      "~CUSTOM:BlockOfBismuth",
+      "~CUSTOM:BlockofRuby",
+      "~CUSTOM:DeepslateSapphireOre",
+      "~CUSTOM:SapphireOre"
+    ],
+    "BLOCKS:minecraft:needs_diamond_tool": [
+      "~CUSTOM:EndBismuthOre",
+      "~CUSTOM:EndSapphireOre",
+      "~CUSTOM:EndRubyOre",
+      "~CUSTOM:NetherSapphireOre",
+      "~CUSTOM:NetherBismuthOre",
+      "~CUSTOM:NetherRubyOre",
+      "~CUSTOM:DeepslateBismuthOre",
+      "~CUSTOM:DeepslateRubyOre",
+      "~CUSTOM:RubyOre"
+    ],
+    "ITEMS:minecraft:head_armor": [
+      "~CUSTOM:Sapphire.helmet",
+      "~CUSTOM:Bismuth.helmet",
+      "~CUSTOM:Ruby.helmet"
+    ],
+    "ITEMS:minecraft:chest_armor": [
+      "~CUSTOM:Sapphire.body",
+      "~CUSTOM:Bismuth.body",
+      "~CUSTOM:Ruby.body"
+    ],
+    "ITEMS:minecraft:leg_armor": [
+      "~CUSTOM:Sapphire.legs",
+      "~CUSTOM:Bismuth.legs",
+      "~CUSTOM:Ruby.legs"
+    ],
+    "ITEMS:minecraft:foot_armor": [
+      "~CUSTOM:Sapphire.boots",
+      "~CUSTOM:Bismuth.boots",
+      "~CUSTOM:Ruby.boots"
+    ],
+    "ITEMS:ore_genesis:ruby_repair_items": [
+      "~CUSTOM:RubyGem"
+    ],
+    "ITEMS:ore_genesis:bismuth_repair_items": [
+      "~CUSTOM:BismuthGem"
+    ],
+    "ITEMS:ore_genesis:sapphire_repair_items": [
+      "~CUSTOM:SapphireGem"
+    ],
+    "ITEMS:minecraft:pickaxes": [
+      "~CUSTOM:RubyPickaxe"
+    ],
+    "ITEMS:ore_genesis:ruby_pickaxe_repair_items": [
+      "~CUSTOM:RubyGem"
+    ],
+    "ITEMS:minecraft:hoes": [
+      "~CUSTOM:RubyHoe"
+    ],
+    "ITEMS:ore_genesis:ruby_hoe_repair_items": [
+      "~CUSTOM:RubyGem"
+    ],
+    "ITEMS:minecraft:swords": [
+      "~CUSTOM:RubySword"
+    ],
+    "ITEMS:ore_genesis:ruby_sword_repair_items": [
+      "~CUSTOM:RubyGem"
+    ],
+    "ITEMS:minecraft:shovels": [
+      "~CUSTOM:RubyShovel"
+    ],
+    "ITEMS:ore_genesis:ruby_shovel_repair_items": [
+      "~CUSTOM:RubyGem"
+    ],
+    "ITEMS:minecraft:axes": [
+      "~CUSTOM:RubyAxe"
+    ],
+    "ITEMS:ore_genesis:ruby_axe_repair_items": [
+      "~CUSTOM:RubyGem"
+    ]
+  },
+  "tab_element_order": {},
+  "language_map": {
+    "en_us": {
+      "item.ore_genesis.ruby_gem": "Ruby Gem",
+      "item_group.ore_genesis.ore_genesis_items_tab": "Ore Genesis Items Tab",
+      "item.ore_genesis.raw_ruby": "Raw Ruby",
+      "item_group.ore_genesis.ore_genesis_ore_tab": "Ore Genesis Ore Tab",
+      "item.ore_genesis.raw_bisumth": "Raw Bisumth",
+      "item.ore_genesis.bismuth_gem": "Bismuth Gem",
+      "item.ore_genesis.raw_sapphire": "Raw Sapphire",
+      "item.ore_genesis.sapphire_gem": "Sapphire Gem",
+      "item.ore_genesis.sapphire_ore": "Sapphire Ore",
+      "item.ore_genesis.deepslate_sapphire_ore": "Deepslate Sapphire Ore",
+      "item.ore_genesis.blockof_ruby": "Block Of Ruby",
+      "item.ore_genesis.block_of_bismuth": "Block Of Bismuth",
+      "item.ore_genesis.block_of_sapphire": "Block Of Sapphire",
+      "item.ore_genesis.ruby_ore": "Ruby Ore",
+      "item.ore_genesis.deepslate_ruby_ore": "Deepslate Ruby Ore",
+      "item.ore_genesis.bismuthores": "Bismuth Ore",
+      "item.ore_genesis.deepslate_bismuth_ore": "Deepslate Bismuth Ore",
+      "item.ore_genesis.nether_ruby_ore": "Nether Ruby Ore",
+      "item.ore_genesis.nether_bismuth_ore": "Nether Bismuth Ore",
+      "item.ore_genesis.nether_sapphire_ore": "Nether Sapphire Ore",
+      "item.ore_genesis.end_ruby_ore": "End Ruby Ore",
+      "item.ore_genesis.end_sapphire_ore": "End Sapphire Ore",
+      "item.ore_genesis.end_bismuth_ore": "End Bismuth Ore",
+      "item.ore_genesis.ruby_chestplate": "Ruby Chestplate",
+      "item.ore_genesis.ruby_helmet": "Ruby Helmet",
+      "item.ore_genesis.ruby_boots": "Ruby Boots",
+      "item.ore_genesis.ruby_leggings": "Ruby Leggings",
+      "item.ore_genesis.bismuth_boots": "Bismuth Boots",
+      "item.ore_genesis.bismuth_leggings": "Bismuth Leggings",
+      "item.ore_genesis.bismuth_chestplate": "Bismuth Chestplate",
+      "item.ore_genesis.bismuth_helmet": "Bismuth Helmet",
+      "item.ore_genesis.sapphire_chestplate": "Sapphire Chestplate",
+      "item.ore_genesis.sapphire_helmet": "Sapphire Helmet",
+      "item.ore_genesis.sapphire_boots": "Sapphire Boots",
+      "item.ore_genesis.sapphire_leggings": "Sapphire Leggings",
+      "item.ore_genesis.ruby_pickaxe": "Ruby Pickaxe",
+      "item.ore_genesis.ruby_hoe": "Ruby Hoe",
+      "item.ore_genesis.ruby_sword": "Ruby Sword",
+      "item.ore_genesis.ruby_shovel": "Ruby Shovel",
+      "item.ore_genesis.ruby_axe": "Ruby Axe"
+    }
+  },
+  "metadata": {
+    "files": [
+      "src/main/java/net/mayavampire/oregenesis/mixin/PiglinAiMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/init/OreGenesisModArmorModels.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/EquipmentLayerRendererMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/init/OreGenesisModBlocksRenderers.java",
+      "src/main/java/net/mayavampire/oregenesis/init/OreGenesisModBlocks.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/ServerPlayerMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/init/OreGenesisModItems.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/RepairItemRecipeMixin.java",
+      "src/main/resources/ore_genesis.mixins.json",
+      "src/main/java/net/mayavampire/oregenesis/mixin/CommandsMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/ExperienceOrbMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/OreGenesisModClient.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/PlayerMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/BlockItemMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/BoneMealItemMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/LivingEntityMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/event/PlayerEvents.java",
+      "src/main/java/net/mayavampire/oregenesis/event/MiscEvents.java",
+      "src/main/java/net/mayavampire/oregenesis/event/BlockEvents.java",
+      "src/main/java/net/mayavampire/oregenesis/mixin/ItemStackMixin.java",
+      "src/main/java/net/mayavampire/oregenesis/init/OreGenesisModTabs.java",
+      "src/main/java/net/mayavampire/oregenesis/event/ItemEvents.java",
+      "src/main/resources/META-INF/ore_genesis.accesswidener",
+      "src/main/resources/pack.mcmeta",
+      "src/main/java/net/mayavampire/oregenesis/init/OreGenesisModFeatures.java",
+      "src/main/java/net/mayavampire/oregenesis/event/LivingEntityEvents.java",
+      "src/main/resources/fabric.mod.json",
+      "src/main/java/net/mayavampire/oregenesis/OreGenesisMod.java"
+    ]
+  },
+  "foldersRoot": {
+    "name": "~",
+    "children": []
+  },
+  "workspaceSettings": {
+    "modid": "ore_genesis",
+    "modName": "Ore Genesis",
+    "version": "2.0.3",
+    "description": "OreGenesis - Expand Your World, One Vein at a Time OreGenesis is a Minecraft mod that breathes new life into your mining adventures by introducing powerful new ores across the Overworld, Nether, and End. Delve deep and discover Sapphire and so much more, a rare and radiant resource found in multiple layers of the world—including Deepslate depths, Nether crusts, and Endstone caverns.  But it’s more than just ore. OreGenesis adds:  🪨 New Ores: Sapphire variants generated in each dimension, adding diversity and challenge to mining. With More Coming out.  ⚒️ Craftable Gear: Forge Sapphire tools, armor, and weapons that rival diamond and netherite with unique traits.  ✨ Special Items: Unlock progression with custom items and components that enhance enchantments, durability, or crafting.  🗺️ Balanced Progression: Seamlessly integrated into worldgen, with ores scaled to biome and depth for exploration rewards.  Whether you\u0027re a builder, explorer, or warrior, OreGenesis gives you the resources—and the reason—to go deeper.",
+    "author": "MayaVampire",
+    "websiteURL": "https://modrinth.com/mod/ore-genesis",
+    "license": "All Rights Reserved",
+    "serverSideOnly": false,
+    "updateURL": "https://mayavampire.github.io/ModUpdate.json/ModUpdate.json",
+    "modPicture": "chatgpt_image_dec_3_2025_06_59_12_pm",
+    "requiredMods": [],
+    "dependencies": [],
+    "dependants": [],
+    "mcreatorDependencies": [],
+    "currentGenerator": "fabric-1.21.8",
+    "credits": "Created using mod maker MCreator - https://mcreator.net/about",
+    "modElementsPackage": "net.mayavampire.oregenesis"
+  },
+  "mcreatorVersion": 202500345720
+}

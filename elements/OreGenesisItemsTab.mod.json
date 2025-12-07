@@ -1,0 +1,11 @@
+{
+  "_fv": 79,
+  "_type": "tab",
+  "definition": {
+    "name": "Ore Genesis Items Tab",
+    "icon": {
+      "value": "CUSTOM:RubyGem"
+    },
+    "showSearch": false
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 2.2,
+  "cookingtime": 90,
+  "ingredient": "ore_genesis:raw_ruby",
+  "result": {
+    "id": "ore_genesis:ruby_gem"
+  }
+}

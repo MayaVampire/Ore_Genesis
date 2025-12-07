@@ -1,0 +1,10 @@
+{
+  "type": "minecraft:blasting",
+  "category": "misc",
+  "experience": 1.7,
+  "cookingtime": 90,
+  "ingredient": "ore_genesis:raw_bisumth",
+  "result": {
+    "id": "ore_genesis:bismuth_gem"
+  }
+}

@@ -1,0 +1,20 @@
+{
+  "replace": false,
+  "values": [
+    "ore_genesis:nether_bismuth_ore",
+    "ore_genesis:deepslate_sapphire_ore",
+    "ore_genesis:deepslate_ruby_ore",
+    "ore_genesis:blockof_ruby",
+    "ore_genesis:sapphire_ore",
+    "ore_genesis:ruby_ore",
+    "ore_genesis:block_of_sapphire",
+    "ore_genesis:block_of_bismuth",
+    "ore_genesis:deepslate_bismuth_ore",
+    "ore_genesis:end_bismuth_ore",
+    "ore_genesis:end_ruby_ore",
+    "ore_genesis:bismuthores",
+    "ore_genesis:nether_sapphire_ore",
+    "ore_genesis:end_sapphire_ore",
+    "ore_genesis:nether_ruby_ore"
+  ]
+}
